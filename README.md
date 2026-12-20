@@ -1,6 +1,8 @@
 # catchans_presents_web
 Retro 2D crane game
 
+[play](https://y-tetsu.github.io/catchans_presents_web)
+
 ![title](images/catchans_presents_title.gif)
 
 ![play](images/catchans_presents_meny.gif)
