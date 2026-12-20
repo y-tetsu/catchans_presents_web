@@ -1,0 +1,31 @@
+# Game Assets License
+
+Copyright (c) 2026 y-tetsu. All rights reserved.
+
+All graphics, characters, animations, music, sound effects, and other creative assets included in this project are protected by copyright.
+
+Without prior written permission from the copyright holder, you may not:
+
+- Extract or reuse any assets from this game.
+- Copy, modify, or redistribute the assets.
+- Use the assets in other games, applications, videos, or other projects.
+- Sell or commercially exploit the assets.
+- Use the characters or visual designs to create derivative products.
+
+Gameplay videos and livestreams featuring the game are permitted.
+
+---
+
+# ゲーム素材利用条件
+
+本ゲームに含まれる画像、キャラクター、アニメーション、音楽、効果音、その他の創作素材は著作権法によって保護されています。
+
+著作権者の事前の書面による許可なく、以下の行為を禁止します。
+
+- ゲームから素材を抽出して再利用すること。
+- 素材の複製、改変、再配布。
+- 他のゲーム、アプリケーション、動画、その他のプロジェクトへの素材の転用。
+- 素材の販売および商用利用。
+- キャラクターやデザインを利用した派生商品の制作。
+
+ゲームを使用した実況動画およびライブ配信は許可します。

@@ -1,0 +1,35 @@
+# Software License
+
+Copyright (c) 2026 y-tetsu. All rights reserved.
+
+The source code and compiled software of this project are protected by copyright.
+
+Without prior written permission from the copyright holder, you may not:
+
+- Copy or redistribute the source code.
+- Modify or create derivative works based on the source code.
+- Reverse engineer, decompile, or extract the software for reuse in other projects.
+- Redistribute or publish modified or unmodified versions of the software.
+- Use the software or its source code for commercial purposes.
+
+This software is provided for personal, non-commercial use only.
+
+All rights not expressly granted are reserved.
+
+---
+
+# プログラム利用条件
+
+本プロジェクトのソースコードおよびビルド済みプログラムは著作権法によって保護されています。
+
+著作権者の事前の書面による許可なく、以下の行為を禁止します。
+
+- ソースコードの複製および再配布。
+- ソースコードの改変および派生物の作成。
+- 他のプロジェクトへの転用を目的としたリバースエンジニアリング、逆コンパイル、プログラムの抽出。
+- 改変・未改変を問わず、プログラムの再配布および公開。
+- プログラムまたはソースコードの商用利用。
+
+本プログラムは個人の非商用利用に限り提供されます。
+
+明示的に許諾されていないすべての権利は、著作権者に留保されます。

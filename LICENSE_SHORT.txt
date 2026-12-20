@@ -1,0 +1,39 @@
+# Copyright and Usage
+
+Copyright (c) 2026 y-tetsu. All rights reserved.
+
+This game is provided for personal, non-commercial use.
+
+**You are allowed to:**
+- Play the game freely.
+- Share links to the official game page.
+- Record and publish gameplay videos and livestreams.
+
+**You are NOT allowed to:**
+- Redistribute or re-upload the game or its files without permission.
+- Extract, copy, modify, or reuse the source code or game assets.
+- Use the game's graphics, music, sound effects, or characters in other projects without permission.
+- Sell or commercially exploit any part of the game without permission.
+
+For details, see LICENSE_CODE.txt and LICENSE_ASSETS.txt.
+
+---
+
+# 著作権および利用条件
+
+Copyright (c) 2026 y-tetsu. All rights reserved.
+
+本ゲームは個人の非商用利用を目的として公開しています。
+
+**許可すること**
+- ゲームを自由にプレイすること。
+- 公式ゲーム公開ページへのリンクを共有すること。
+- ゲーム実況動画の投稿およびライブ配信。
+
+**禁止すること**
+- 許可なくゲーム本体やファイルを再配布・再アップロードすること。
+- ソースコードやゲーム素材を抽出・複製・改変・転用すること。
+- 画像・音楽・効果音・キャラクターを他の作品に無断使用すること。
+- 許可なくゲームの全部または一部を販売・商用利用すること。
+
+詳細は LICENSE_CODE.txt および LICENSE_ASSETS.txt を参照してください。
